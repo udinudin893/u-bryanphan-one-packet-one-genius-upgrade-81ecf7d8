@@ -4,14 +4,14 @@ make.fun entry for `u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8` — one 
 naming the single best real-world upgrade that turns a packet of instant noodles into a
 restaurant-grade bowl.
 
-## The line (140 characters, one sentence)
+## The line (154 characters, one sentence)
 
-> Fry the noodle cake in smoking oil until its edges blister and crackle, then drown it in
-> boiling broth so the crisp strands sigh and soften.
+> Fry the seasoning powder in hot oil until it darkens and smells like a street stall, then
+> pour in the water so the broth arrives already toasted and deep.
 
-The trick: fry the dry noodle cake crisp in smoking-hot oil first, then pour the boiling
-broth over it — the Cantonese crispy-noodle move. The edges stay golden and crackling
-while the strands drink the broth, so one bowl carries crunch, steam, and slurp at once.
+The trick: bloom the seasoning powder in hot oil first, until it darkens and smells like a
+street stall, then pour in the water — the broth arrives already toasted and deep, carrying
+the fried flavour into every strand.
 
 ## How to run
 

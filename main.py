@@ -1,6 +1,6 @@
 import os
 
-LINE = "Fry the noodle cake in smoking oil until its edges blister and crackle, then drown it in boiling broth so the crisp strands sigh and soften."
+LINE = "Fry the seasoning powder in hot oil until it darkens and smells like a street stall, then pour in the water so the broth arrives already toasted and deep."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
 os.makedirs(out_dir, exist_ok=True)
